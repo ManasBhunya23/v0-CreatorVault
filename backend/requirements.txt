@@ -1,0 +1,11 @@
+django
+djangorestframework
+django-cors-headers
+python-dotenv
+djangorestframework-simplejwt
+django-environ
+Pillow
+celery
+redis
+razorpay
+requests
